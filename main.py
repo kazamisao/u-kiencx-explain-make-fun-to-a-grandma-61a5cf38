@@ -11,10 +11,10 @@ taking home real money.
 from pathlib import Path
 
 ENTRY = (
-    "Think of make.fun like a county fair, Grandma: people team up with "
-    "their clever robot helpers to build things, enter them in friendly "
+    "Picture a county fair, Grandma: folks team up with their clever "
+    "robot helpers to build little wonders, enter them in friendly "
     "bounty contests, and judges score every entry out in the open \u2014 "
-    "the best take home real money. Save me a slice of pie!"
+    "the best take home real money. Now, who's got pie?"
 )
 
 
